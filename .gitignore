@@ -78,3 +78,23 @@ logs/convergence/*/eval/*/export/
 logs/convergence/*.train.log
 logs/convergence/**/*.partial.jsonl
 
+# Editor-local state.
+.vscode/
+
+# Large generated model, simulator, and video artifacts.
+*.pt
+*.pth
+*.ckpt
+*.mjb
+*.onnx
+*.engine
+*.mp4
+*.mkv
+
+# Keep the submitted policy artifacts and the selected checkpoints in the
+# curated training lineage versioned.
+!/final.pt
+!/submission/final.pt
+!/submission/final_weights.pt
+!/logs/**/selected/model_*.pt
+
